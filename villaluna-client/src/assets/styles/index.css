@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #f4f4f5;
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+
+  /* NU Theme Colors */
+  --color-nu-blue: #003A8F;
+  --color-nu-blue-dark: #002a6a;
+  --color-nu-blue-light: #e6f0ff;
+  --color-nu-gold: #F5B800;
+  --color-nu-gold-dark: #d4a000;
+  --color-nu-bg: #F8FAFC;
+  --color-nu-surface: #FFFFFF;
+  --color-nu-text: #0F172A;
+  --color-nu-text-secondary: #64748B;
+  --color-nu-border: #E2E8F0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+
+  body {
+    @apply bg-nu-bg text-nu-text antialiased;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+}
+
